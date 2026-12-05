@@ -31,7 +31,7 @@
 @@||api16-access-ttp.tiktokpangle-b.us^
 @@||api16-access-wf-sg.pangle.io^
 @@||api16-dual-event-sg2.pangle.io^
-@@||app-measurement.com^
+! app-measurement.com
 @@||applvn.com^
 @@||assets.mintegral.com^
 @@||at.alicdn.com^
@@ -78,13 +78,12 @@
 @@||events.ads.vungle.com^
 @@||ext-strm-nskttk01.strm.yandex.net^
 @@||external-api.mediabilling.yandex.ru^
-@@||facebook.com^
 @@||facebook.net^
 @@||favicon.yandex.net^
 @@||fbcdn.net^
 @@||fbsbx.com^
 @@||fcm.googleapis.com^
-@@||firebaseinstallations.googleapis.com^
+! firebaseinstallations.googleapis.com
 @@||firebasestorage.googleapis.com^
 @@||frontend.vh.yandex.ru^
 @@||fyber.com^
