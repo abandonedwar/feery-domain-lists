@@ -85,6 +85,7 @@
 ||rambler.ru^
 ||rebus.rustore.ru^
 ||redirect.appmetrica.yandex.com^
+||reportna1.centauriglobal.com^
 ||resolver.msg.global.xiaomi.net^
 ||retcode.alicdn.com^
 ||router.miwifi.com^
