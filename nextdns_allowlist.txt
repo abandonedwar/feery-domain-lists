@@ -31,7 +31,7 @@ api16-access-ttp-b.tiktokpangle.us
 api16-access-ttp.tiktokpangle-b.us
 api16-access-wf-sg.pangle.io
 api16-dual-event-sg2.pangle.io
-app-measurement.com
+#app-measurement.com                  # testing
 applvn.com
 assets.mintegral.com
 at.alicdn.com
@@ -78,13 +78,13 @@ eventfnt-eu.dsp-api.moloco.com
 events.ads.vungle.com
 ext-strm-nskttk01.strm.yandex.net
 external-api.mediabilling.yandex.ru
-facebook.com
+#facebook.com                                # conflicts with graph.facebook.com blocking rule
 facebook.net
 favicon.yandex.net
 fbcdn.net
 fbsbx.com
 fcm.googleapis.com
-firebaseinstallations.googleapis.com
+#firebaseinstallations.googleapis.com        # testing
 firebasestorage.googleapis.com
 frontend.vh.yandex.ru
 fyber.com
