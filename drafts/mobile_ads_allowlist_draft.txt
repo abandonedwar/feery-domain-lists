@@ -1,0 +1,336 @@
+# ==========================================
+# 1. REWARDED VIDEO — ALLOWLIST
+# ==========================================
+# --- Unity Cloud Services ---
+cdp.cloud.unity3d.com						# Unity Cloud Diagnostics/events, needed for some games at startup
+config.uca.cloud.unity3d.com				# Unity Remote Config, can block game sync if blocked
+
+# --- Unity Ads / LevelPlay ---
+auction-load.unityads.unity3d.com
+cdn-creatives-cf-prd.acquire.unity3dusercontent.com
+cdn-store-icons-akamai-prd.unityads.unity3d.com
+configv2.unityads.unity3d.com
+gateway.unityads.unity3d.com
+httpkafka.unityads.unity3d.com
+o.isx.unity3d.com							# Unity LevelPlay status/config
+publisher-config.unityads.unity3d.com
+scar.unityads.unity3d.com
+w.isx.unity3d.com							# Unity LevelPlay/ISX SDK connection
+webview.unityads.unity3d.com
+*.mediation.unity3d.com						# Could cover everything below with certain blockers
+a-adq.mediation.unity3d.com
+gw.mediation.unity3d.com
+gw1.mediation.unity3d.com
+i-adq.mediation.unity3d.com
+i-sdk.mediation.unity3d.com
+mediation.unity3d.com
+o-adq.mediation.unity3d.com
+o-iab-imp-counters.mediation.unity3d.com	# Impression counter endpoint
+o-iab-notifications.mediation.unity3d.com
+o-sdk.mediation.unity3d.com
+*.iads.unity3d.com							# Could cover everything below with certain blockers
+ae.iads.unity3d.com
+cdn.iads.unity3d.com
+html-uap.iads.unity3d.com
+iads.unity3d.com
+icon-uap.iads.unity3d.com
+img-dyn-uap.iads.unity3d.com
+img-uap.iads.unity3d.com
+o.iads.unity3d.com
+vid-uap.iads.unity3d.com
+
+# --- AppLovin / SafeDK ---
+a.applovin.com
+a4.applovin.com
+d.applovin.com
+edge.safedk.com
+img.applovin.com
+ms.applovin.com
+ms4.applovin.com
+prod-a4.applovin.com
+prod-mediate-events.applovin.com
+rt.applovin.com
+stage-mediate-events.applovin.com
+sts.applovin.com
+*.applvn.com		# Could cover everything below with certain blockers
+a.applvn.com
+applvn.com
+d.applvn.com
+ms.applvn.com
+ms4.applvn.com
+rt.applvn.com
+
+# --- Vungle / Liftoff ---
+cdn-lb.vungle.com
+config.ads.vungle.com
+events.ads.vungle.com						# Event endpoint tracker
+adexp.liftoff.io
+cdn.liftoff.io
+cdn.liftoff-creatives.io
+impression-europe.liftoff.io				# Event endpoint tracker
+
+# --- Mintegral / Rayjump ---
+assets.mintegral.com
+playable.mintegral.com
+play.mintegral.com
+pok.mintegral.net
+nl-new-cdn-ssplib-europe-west4-c-hb.mtgglobals.com		# Ad CDN
+*.rayjump.com											# Could cover everything below with certain blockers
+check-tcp.rayjump.com
+configure-tcp.rayjump.com
+lazy-tcp.rayjump.com
+policy-tcp.rayjump.com
+rayjump.com
+vg-adx-bid-feedback.rayjump.com
+
+# --- Pangle (ByteDance) ---
+api16-access-sg.pangle.io
+api16-access-wf-sg.pangle.io
+api16-access-ttp.tiktokpangle-b.us
+api16-access-ttp-b.tiktokpangle.us
+api16-dual-event-sg2.pangle.io
+ssdk-sg.pangle.io
+sf16-static.i18n-pglstatp.com
+
+# --- Moloco ---
+cdn-f.adsmoloco.com
+noti-eu.adsmoloco.com
+tr-eu.adsmoloco.com							# Required tracker
+eventfnt-eu.dsp-api.moloco.com
+sdkapi.dsp-api.moloco.com
+sdkopmetrics-us.dsp-api.moloco.com			# Try blocking it and see, maybe it won't hurt
+
+# --- Fyber / Inner-active ---
+cached-ad-a.fyber.com
+cached-ad-b.fyber.com
+fyber.com
+clientapi-telefonica.dtignite.com
+dtignite.com
+cdn2.inner-active.mobi
+sdk-events.inner-active.mobi
+wv.inner-active.mobi
+
+# --- Yodo1 ---
+c1.yodo1.com
+sdk-mas.yodo1.com
+
+# --- inmobi ---
+advertising.inmobi.com
+config.inmobi.com
+telemetry.sdk.inmobi.com					# SDK Telemetry (connectivity check)
+inmobicdn.net
+
+# --- Tapjoy ---
+connect.tapjoy.com
+placements.tapjoy.com						# Available placements check
+rpc.tapjoy.com								# Ad calls
+tapjoyads.com
+
+# --- Persona.ly ---
+*.personaly.bid					# Could cover everything below with certain blockers
+content.cdn.personaly.bid
+ny-event.personaly.bid
+personaly.bid
+sg-event.personaly.bid
+us-unattr.personaly.bid
+
+# --- TradPlus ---
+api.tradplusad.com
+event.tradplusad.com
+
+# --- Bidease ---
+creative-cdn77.bidease.com
+
+# --- ADX corp kr ---
+api.adxcorp.kr
+api.mediation.adxcorp.kr
+
+# ========================================================================================================================================================
+# Everything listed below (for this part) was not encountered in the DNS logs during testing, but is mentioned in the Unity LevelPlay documentation/online.
+# Consider it a bit less reliable.
+# ========================================================================================================================================================
+
+# --- Meta Audience Network ---
+cdn.fbsbx.com
+facebook.com
+facebook.net
+fbcdn.net
+fbsbx.com
+
+# --- Amazon Publisher Services ---
+aax-eu.amazon-adsystem.com
+aax-us-east.amazon-adsystem.com
+amazon-adsystem.com
+
+# --- BidMachine ---
+api.bidmachine.io
+bmlink-eu-a.bidmachine.io
+bm-ads.io
+cta.bidmachine.io
+d.lazybumblebee.com
+lazybumblebee.com
+
+# --- ironSource / LevelPlay ---
+ironsrc.com
+isappcloud.com
+init.supersonicads.com						# SDK Initialization
+outcome.supersonicads.com					# Mediation
+supersonicads.com
+
+# --- Chartboost ---
+a2.chartboost.com							# Video and icons delivery
+chartboost.com
+load.mediation-sdk.chartboost.com			# Mediation
+
+# --- BIGO Ads ---
+bigo.tv
+bigovideo.tv
+
+# --- HyprMX ---
+hyprmx.com
+
+# --- MobileFuse ---
+mobilefuse.com
+
+# --- Ogury ---
+ogury.com
+presage.io
+
+# --- Smaato ---
+smaato.com
+
+# --- Verve (HyBid) ---
+hybid.com
+pubnative.net
+verve.com
+
+# --- LINE Ads ---
+line-apps.com
+line.me
+
+# --- SuperAwesome ---
+superawesome.com
+superawesome.tv
+
+# --- PubMatic ---
+pubmatic.com
+image8.pubmatic.com
+
+# --- YSO Network ---
+ysocorp.com
+
+# ==========================================
+# 4. EXCEPTIONS (NEVER BLOCK)
+# ==========================================
+
+api.revenuecat.com							# in-app purchases verification
+app-measurement.com							# Block may ruin connectivity check 	# first test proved unnecessary
+fcm.googleapis.com
+firebaseinstallations.googleapis.com												# first test proved unnecessary
+firebasestorage.googleapis.com
+mtalk.google.com
+
+# ==========================================
+# 5. RUSSIAN NETWORKS & SERVICES #Note:Yandex ads/VK/etc. are not whitelisted due to being too invasive and covering every ad type from a single domain. It is not possible to unblock rewarded videos without also unblocking online banner ads.
+# ==========================================
+# a. EXCEPTIONS (NEVER BLOCK - Services)
+# ==========================================
+# --- Yandex --- divide by services if possible (disk, maps, music, yandex pay etc.)
+afisha.yandex.ru
+avatars.mds.yandex.net
+widget.afisha.yandex.ru
+alice.yandex.ru
+api-maps.yandex.ru
+static-maps.yandex.ru
+api.browser.yandex.ru
+api.divpro.yandex.ru
+api.music.yandex.ru
+api.plus.yandex.ru
+plus.yandex.ru
+payment-widget.plus.yandex.ru
+api.events.plus.yandex.net
+bank.yandex.ru
+books.yandex.ru
+captcha-api.yandex.ru
+core-render-tiles.maps.yandex.net
+disk.yandex.ru
+downloader.disk.yandex.ru
+docs.yandex.ru
+docviewer.yandex.ru
+eda.yandex.ru
+tc.eats.yandex.ru
+teleport.edadeal.yandex.ru
+egw.sp.plet.yandex.ru
+sp.yandex.ru
+suggest-maps.yandex.ru
+external-api.mediabilling.yandex.ru
+frontend.vh.yandex.ru
+id.yandex.ru
+passport.yandex.ru
+sso.passport.yandex.ru
+storage.mds.yandex.net
+ipa.market.yandex.ru
+maps.yandex.net
+market.yandex.ru
+market-baobab.yandex.ru
+m.taxi.yandex.ru
+push.yandex.ru
+iot.quasar.yandex.ru
+sso.kinopoisk.ru
+strm.yandex.ru
+ext-strm-nskttk01.strm.yandex.net
+suggest.yandex.ru
+widget.tickets.yandex.ru
+favicon.yandex.net
+yandex.st
+yastatic.net
+
+# --- Mail.ru / VK Group ---
+api.vk.com
+auth.mail.ru
+e.mail.ru
+imgsmail.ru
+kbr.rustore.ru
+o2.mail.ru
+static.rustore.ru				# App store images
+vkuser.net
+vkuseraudio.net
+vkuserphoto.net
+vkuservideo.net
+vkvideo.com
+vkvideo.ru
+wallet.mail.ru
+www.rustore.ru
+
+# ==========================================
+# 6. OTHER EXCEPTIONS (AD UNRELATED) # These are covered by some blocklists and need to be manually whitelisted to prevent various games or services from breaking.
+# ==========================================
+# --- Wildberries app ---
+antibot.wildberries.ru
+
+# --- Hoyoverse ---
+minor-api-os.hoyoverse.com
+
+# --- Qualcomm --- (Blocking may break GPS in map applications)
+xtrapath1.izatcloud.net
+xtrapath2.izatcloud.net
+xtrapath3.izatcloud.net
+
+# --- AliCloud CDNs ---
+g.alicdn.com
+img.alicdn.com
+at.alicdn.com
+aeis.alicdn.com
+ae01.alicdn.com
+ae04.alicdn.com
+sc01.alicdn.com
+retcode-us-west-1.arms.aliyuncs.com				# AliCloud Application Real-Time Monitoring
+
+# --- Public Libraries ---
+cdn.jsdelivr.net
+
+# --- Google Delivery Network ---
+beacons.gcp.gvt2.com							# not sure
+
+# --- ByteDance ---
+v16-ad.byteoversea.com							# Video assets

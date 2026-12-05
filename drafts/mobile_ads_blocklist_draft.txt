@@ -1,0 +1,196 @@
+# ==========================================
+# 2. TRACKERS — BLOCKLIST, UNNECESSARY TELEMETRY
+# ==========================================
+# --- Unity Ads / LevelPlay ---
+hbevents-public.mz.unity3d.com				# Header bidding events
+events.mz.unity3d.com						# MZ telemetry/events
+
+# --- AppsFlyer ---
+appsflyersdk.com
+adrevenue.appsflyersdk.com
+*.cdn-settings.appsflyersdk.com
+*.conversions.appsflyersdk.com
+*.inapps.appsflyersdk.com
+*.register.appsflyersdk.com
+*.launches.appsflyersdk.com
+*-cdn-settings.appsflyersdk.com
+*-conversions.appsflyersdk.com
+*-inapps.appsflyersdk.com
+*-register.appsflyersdk.com
+*-launches.appsflyersdk.com
+
+# --- Adjust (Attribution & Analytics) ---
+*.adjust.com
+*.adjust.io
+*.adjust.net.in
+*.adjust.world
+*.adjust.cn
+
+# --- AppLovin ---
+e.axon.ai
+
+# --- Sentry ---
+*.ingest.sentry.io
+
+# --- CrashSight / Tencent / Level Infinite ---
+android.bugly.qq.com
+android.crashsight.wetest.net
+bluepoch.aihelp.net
+datacollection-en.sl916.com
+glcs.listdl.com
+dl.listdl.com
+
+# --- Sunborn ---
+sentry-oversea.sunborngame.com
+gf2-logserver-us.sunborngame.com
+track-us.sunborngame.com
+sunbornnetwork.aihelp.net
+
+# --- Yostar ---
+yostar.aihelp.net
+yostar1.aihelp.net
+yostar-oversea-client-logging.ap-southeast-1.log.aliyuncs.com
+yostar-oversea-netsdk-logging.ap-southeast-1.log.aliyuncs.com
+oser.ns.aliyuncs.com				# Alibaba Cloud log
+
+# --- Gryphline ---
+event-log-api-ipv6.gryphline.com
+event-log-api-data-platform-data-lake-prod.gryphline.com
+native-log-collect.gryphline.com
+perf-qa-a.gryphline.com
+
+# --- Nexon ---
+toy.log.nexon.io
+forum.nexon.com
+ssl.nexon.com
+toy-pages.nexon.com
+
+# --- Google Firebase / Analytics ---
+crashlyticsreports-pa.googleapis.com
+firebase-settings.crashlytics.com
+firebaselogging.googleapis.com
+fundingchoicesmessages.google.com
+google-analytics.com
+googletagmanager.com
+metric.gstatic.com
+ogads-pa.clients6.google.com
+www.googletagmanager.com
+
+# --- Meta Audience Network ---
+connect.facebook.net
+graph.facebook.com
+
+# --- Social trackers ---
+log-boot.tiktokv.com
+mon.tiktokv.com
+mon-va.tiktokv.com
+snssdk1180.onelink.me
+beacon.shazam.com
+
+# --- Xiaomi ---
+*.ad.xiaomi.com
+ad.xiaomi.com
+zeus.ad.xiaomi.com
+jupiter.intl.sys.miui.com
+track.ad.xiaomi.com
+sdkconfig.ad.xiaomi.com
+log.ad.xiaomi.com
+globalapi.ad.xiaomi.com
+e.ad.xiaomi.com
+api.ad.xiaomi.com
+app.chat.global.xiaomi.net
+authbe.sec.intl.miui.com
+router.miwifi.com							# resolves to the local admin interface of Xiaomi Mi Wi-Fi routers
+resolver.msg.global.xiaomi.net
+sg.app.chat.global.xiaomi.net
+
+# --- Miscellaneous ---
+in.appcenter.ms
+line31w.bk6bba-resources.com
+retcode.alicdn.com
+share.flocktory.com
+u24867101.ct.sendgrid.net
+copilot.microsoft.com						# It's pissing me off
+*.nlb.aliyuncsslbintl.com
+aliyuncsslbintl.com
+
+# ==========================================
+# b. RUSSIAN AD & TRACKER DOMAINS (BLOCK) - Won't break these services after blocking.
+# ==========================================
+# --- Yandex ---
+abt.s3.yandex.net				# Yandex Varioqub A/B testing & analytics script CDN
+adfox.ru
+adfox.yandex.ru
+ads.adfox.ru
+ads6.adfox.ru
+ads.yandex.com					# Probably Yandex Mobile rewarded ads, try unblocking if needed
+amc.yandex.ru
+an.yandex.ru
+analytics.mobile.yandex.net
+appmetrica.yandex.net
+banners.adfox.ru
+banners.mobile.yandex.net
+banners-slb.mobile.yandex.net
+clck.yandex.ru
+csp.yandex.net					# Content security policy, present in many blocklists 
+content.adfox.ru
+crash-reports.browser.yandex.net
+egress.yandex.net				# Mostly silent telemetry, safe to block
+egress.yandex.ru
+jstracer.yandex.ru				# Ad tracer
+log.strm.yandex.ru
+matchid.adfox.yandex.ru
+media-adv.market.yandex.ru
+mc.yandex.by
+mc.yandex.com
+mc.yandex.kz
+mc.yandex.ru
+mc.webvisor.com
+mc.webvisor.org
+mobileads.yandex.net
+redirect.appmetrica.yandex.com
+report.appmetrica.yandex.net
+rum.dzen.ru						# Real user monitoring
+startup.mobile.yandex.net
+static-mon.yandex.net			# Monitoring internal Yandex domain, test if it breaks anything
+stats.dzen.ru
+log.dzen.ru						# Test
+clck.dzen.ru					# Test
+tracking.appmetrica.yandex.net
+tracking.ott.yandex.net
+tracking.reserve.appmetrica.yandex.net
+yabs.yandex.ru
+yandexadexchange.net
+yandex.ru						# Block if your DNS resolver respects explicit allowlist overrides over root block rules.
+
+# --- Mail.ru / VK Group ---
+751111.mediascope.mail.ru		# Mediascope audience measurement/telemetry
+ad.mail.ru						# Probably VK Mobile rewarded ads, try unblocking if needed
+ads.rustore.ru
+ads.vk.com
+ads.vk.ru
+count.vk.com
+m.mradx.net
+mytarget.ru
+r.mail.ru
+rebus.rustore.ru				# RuStore Remote Config endpoint, didn't notice any issues after blocking
+rs.mail.ru
+stats.rustore.ru
+target.my.com
+top.mail.ru
+top-fwz1.mail.ru
+tracker-api.vk-analytics.ru
+trk.mail.ru
+
+# --- Miscellaneous ---
+adservings.ru
+adv.widdimo.com
+clicks.af-ru2e2e.com
+liveinternet.ru
+metrics.alfabank.ru
+mod.calltouch.ru
+rambler.ru
+script.marquiz.ru
+smartcallback.ru
+top100.ru
+uma-static.rtbcdn.ru

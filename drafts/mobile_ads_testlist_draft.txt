@@ -1,0 +1,30 @@
+# ==========================================
+# 3. TO TEST / MANUAL REVIEW
+# ==========================================
+# --- Google AdMob / DoubleClick ---
+doubleclick.net
+googleads.g.doubleclick.net					# Could be used for rewards, but mostly browser ads.
+googleadservices.com
+googlesyndication.com
+pubads.g.doubleclick.net					# Could be used for rewards, but mostly browser ads.
+static.doubleclick.net
+mediation.goog								# AdMob Mediation
+ogads-pa.clients6.google.com
+pagead2.googlesyndication.com
+tpc.googlesyndication.com
+www.googletagservices.com
+redirector.gvt1.com
+redirector.gvt1-cn.com
+s0.2mdn.net
+s1.2mdn.net
+
+# --- Swrve ---
+2712.api.swrve.com
+2712.content.swrve.com
+campaign-content.swrve.com
+
+# --- Rambler DSP --- (Not confirmed if related to rewarded videos but may break site functionality)
+cdn.dsp-rambler.ru
+
+# --- Opera Ads ---
+adx.opera.com
